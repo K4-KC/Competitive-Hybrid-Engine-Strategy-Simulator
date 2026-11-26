@@ -11,14 +11,10 @@ config_version=5
 [application]
 
 config/name="C.H.E.S.S. - Competitive Hybrid Engine Strategy Simulator"
-run/main_scene="uid://bxebxg8uuppol"
+run/main_scene="uid://cfnymn6n4bk1u"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="uid://bbhm2rdus2gil"
 config/windows_native_icon="res://chess.ico"
-
-[autoload]
-
-WindowDpi="*res://window_dpi.gd"
 
 [display]
 

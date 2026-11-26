@@ -190,11 +190,11 @@ func _on_play_pressed():
 	
 	match selected_mode:
 		"PvP":
-			target_scene_path = "res://scenes/player_vs_player.tscn"
+			target_scene_path = "res://scenes/player_vs_player/player_vs_player.tscn"
 		"PvC":
-			target_scene_path = "res://scenes/player_vs_computer.tscn"
+			target_scene_path = "res://scenes/player_vs_computer/player_vs_computer.tscn"
 		"Perft":
-			target_scene_path = "res://scenes/perft_analysis.tscn"
+			target_scene_path = "res://scenes/perft_analysis/perft_analysis.tscn"
 	
 	# Verify file exists before changing to avoid crash
 	if ResourceLoader.exists(target_scene_path):

@@ -184,6 +184,10 @@ func get_valid_moves_for_piece(grid_pos: Vector2i) -> Array:
 # --- Input ---
 
 func _input(event):
+	if event is InputEventKey and event.pressed and not event.echo and (event.keycode == KEY_Q or event.keycode == KEY_ESCAPE):
+		get_tree().quit()
+		return
+
 	if is_promoting: return
 
 	if event is InputEventKey and event.pressed and event.keycode == KEY_LEFT:
