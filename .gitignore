@@ -4,7 +4,11 @@ Thumbs.db
 .vs/
 .vscode/
 .idea/
-.claude/
+
+# Claude Code: ignore local state (settings.local.json, worktrees/, ...) but track shared skills and subagents
+.claude/*
+!.claude/skills/
+!.claude/agents/
 
 # Python Virtual Environments
 __pycache__/
